@@ -1096,6 +1096,7 @@ dependencies = [
     { name = "rank-bm25" },
     { name = "requests" },
     { name = "scikit-learn" },
+    { name = "scikit-surprise" },
     { name = "seaborn" },
     { name = "sentence-transformers" },
     { name = "statsmodels" },
@@ -1129,6 +1130,7 @@ requires-dist = [
     { name = "rank-bm25", specifier = ">=0.2.2" },
     { name = "requests", specifier = ">=2.34.2" },
     { name = "scikit-learn", specifier = ">=1.9.0" },
+    { name = "scikit-surprise", specifier = ">=1.1.5" },
     { name = "seaborn", specifier = ">=0.13.2" },
     { name = "sentence-transformers", specifier = ">=5.5.1" },
     { name = "statsmodels", specifier = ">=0.14.6" },
@@ -5184,6 +5186,39 @@ wheels = [
     { url = "https://files.pythonhosted.org/packages/43/26/b341b8dab5998da6270a3a42c2152c578501354d36f944b5856757035ef8/scikit_learn-1.9.0-cp314-cp314t-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:5bad8f8b9950321b54c965fdcbac6c6c55e79e16646b49977bcf3668d3870a1a", size = 9097190, upload-time = "2026-06-02T11:54:24.454Z" },
     { url = "https://files.pythonhosted.org/packages/fb/de/b650b4d69b84468cfa2e28a3ff7b8103743029e6446ce1a97fe060ef688c/scikit_learn-1.9.0-cp314-cp314t-win_amd64.whl", hash = "sha256:78fc56eafd4edb9575d2d8950d1dd152061abb573341a1cb7e099fc40f6c6666", size = 8963204, upload-time = "2026-06-02T11:54:27.428Z" },
     { url = "https://files.pythonhosted.org/packages/ee/f3/ff83d76d7418112e5a61326443cdda87be3545dd8d6599c95b2481a4419e/scikit_learn-1.9.0-cp314-cp314t-win_arm64.whl", hash = "sha256:051075bda8b7aab87b1906ab3d4740a1e1224a19d7b3781a576736edc94e76aa", size = 8222661, upload-time = "2026-06-02T11:54:30.192Z" },
+]
+
+[[package]]
+name = "scikit-surprise"
+version = "1.1.5"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "joblib" },
+    { name = "numpy" },
+    { name = "scipy" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/1d/51/99009e362f9fa24c7dcc4559ed3b1a92bc5e1c63bc9b71963c20bd24b743/scikit_surprise-1.1.5.tar.gz", hash = "sha256:371ac455b06fa6c996960863bfedfe8ec3cd03e670c066f862d20c9de70a413d", size = 153886, upload-time = "2026-05-30T17:12:15.411Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/0e/a7/3ac1418504b2b024e770ecf898c7c64644a38bb6e27a232c91778cef3426/scikit_surprise-1.1.5-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:6c6ebd1682caaacfe77f78518f3086642941d670406a4d7f0c44464be3ad116f", size = 510086, upload-time = "2026-05-30T17:11:08.264Z" },
+    { url = "https://files.pythonhosted.org/packages/e3/a2/100113813c570e344923e5ab74675118ebc2394ff4278e75de387dcd0a7a/scikit_surprise-1.1.5-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:cc606f43e5ebd42ab956a892e295cf6942f24a9d3741152148bddbd30033a03f", size = 3049971, upload-time = "2026-05-30T17:11:22.556Z" },
+    { url = "https://files.pythonhosted.org/packages/36/e5/2ea571c34fd1465f1b2ca50d67c3a86a9d231c5ba9a726d26247e37ab482/scikit_surprise-1.1.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:cb74fb109977f22ae670a18603bfd6c5733193893e4897e051215cc2d5a7b986", size = 3086444, upload-time = "2026-05-30T17:11:41.904Z" },
+    { url = "https://files.pythonhosted.org/packages/01/c6/74c51b462157c054dee4b5a49e669edc8be9eed27d116bd36c4e0ad97447/scikit_surprise-1.1.5-cp311-cp311-win_amd64.whl", hash = "sha256:e0a6056b71c01c9091ab2944f3a6c347921387ffaf1a5e1507853fc6ea69b866", size = 1331544, upload-time = "2026-05-30T17:12:01.957Z" },
+    { url = "https://files.pythonhosted.org/packages/ac/30/fb40deecbded909f41984aa2770beb10b9f67834e5cc3c1a50eecdd4050b/scikit_surprise-1.1.5-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:c556acead106ec6cbd52e988a17851c7c30d1f902c671ace5365e88893b6c023", size = 506572, upload-time = "2026-05-30T17:11:09.931Z" },
+    { url = "https://files.pythonhosted.org/packages/35/bd/d737dca700c3850523fdb9da9b84725f62ee4b7be08e4ccf85774d38c19a/scikit_surprise-1.1.5-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:73f7fa6cc30f257e13e110b23379fa77ab50078cc49efc4cb9eb95ac87441433", size = 3032749, upload-time = "2026-05-30T17:11:25.895Z" },
+    { url = "https://files.pythonhosted.org/packages/9b/bd/cad034452b2222cded45ef4bbfa7d68422b0af803d873cc47e863026d436/scikit_surprise-1.1.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:e047c496ef05eccabc14e892250a88af0d3a170f3387ecf0aebfecb470b34a4d", size = 3085047, upload-time = "2026-05-30T17:11:45.127Z" },
+    { url = "https://files.pythonhosted.org/packages/96/6f/619cd26d49f8d5e5ba3d60ea04165ef8478c973a5494ac327859a3a5c87d/scikit_surprise-1.1.5-cp312-cp312-win_amd64.whl", hash = "sha256:3e4c006e404d7d49b6308f76d61354461c763fbe0143eac488377be071f494e3", size = 1327513, upload-time = "2026-05-30T17:12:05.039Z" },
+    { url = "https://files.pythonhosted.org/packages/d9/6a/60bac676bbb30ce7d6ebf473b3002606bd9f400ddca2aabe047e51607c43/scikit_surprise-1.1.5-cp313-cp313-macosx_11_0_arm64.whl", hash = "sha256:6b99d6135ffb6490e27a6c70fd74e3866429c7b4b29b4b8033769c0221d902c1", size = 503354, upload-time = "2026-05-30T17:11:12.372Z" },
+    { url = "https://files.pythonhosted.org/packages/69/3c/2b8fb0c41137963da82334946ff21a1b448f1a207d4544918e8ce6a3fe1b/scikit_surprise-1.1.5-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:aad6093bf694162821bfe5d9757192be9ebb62a17d5792cea7213ef0721fad03", size = 3000680, upload-time = "2026-05-30T17:11:29.313Z" },
+    { url = "https://files.pythonhosted.org/packages/1d/b0/1d7dec653dd83ac9a9c9f31f935e18e1499b8831e08744b0012e8bfd2831/scikit_surprise-1.1.5-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:3bae235ee3cf08ed1b65e83ea063b31224c7644fc436f4da66c48dd7251c7fe8", size = 3061402, upload-time = "2026-05-30T17:11:48.058Z" },
+    { url = "https://files.pythonhosted.org/packages/06/7e/2df967da0ff84841d3e7f92660cc6a1ec16c1696d618111019bde687233a/scikit_surprise-1.1.5-cp313-cp313-win_amd64.whl", hash = "sha256:be6dd3207def7b9c3a92c5cb2ad9a6481fc2aa4d5056425d0ee16cc1b16e63db", size = 1326238, upload-time = "2026-05-30T17:12:07.946Z" },
+    { url = "https://files.pythonhosted.org/packages/25/2c/4b9e882dadd02a6bd49093849751672cf8fa4a9bbdbb05a0b1e955a3c36b/scikit_surprise-1.1.5-cp314-cp314-macosx_11_0_arm64.whl", hash = "sha256:707021dfd790501a7f8573e91e767f083b321cd50e29a28c1d5db1bf1e0a6d9e", size = 509518, upload-time = "2026-05-30T17:11:13.928Z" },
+    { url = "https://files.pythonhosted.org/packages/20/1e/5690fbce83fb798c14238d6e38e4823db227ccae51effa90cdf1d91981ba/scikit_surprise-1.1.5-cp314-cp314-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:05a8000396a4fcd94c959aa4892cb6dd7c6bc589908bc33e1da7aac18c75fbcf", size = 2992087, upload-time = "2026-05-30T17:11:32.269Z" },
+    { url = "https://files.pythonhosted.org/packages/4b/84/8e4afb7bfa4b933c35762e10f11e162815a121680101fd49692e7d03f1d4/scikit_surprise-1.1.5-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:03ac5be03b4801b501ccbc3afcff0e1e7839b43093ad587d2860ae7789beda33", size = 3029142, upload-time = "2026-05-30T17:11:51.306Z" },
+    { url = "https://files.pythonhosted.org/packages/4c/6f/0f3693c3f835ecd2791166619de93c63cb6705c8ecf5a7286e27a4690945/scikit_surprise-1.1.5-cp314-cp314-win_amd64.whl", hash = "sha256:e1407521b875f461446c054fbd55f67a1420f8dd2d653b73261fe0914c1ad20f", size = 1347556, upload-time = "2026-05-30T17:12:13.934Z" },
+    { url = "https://files.pythonhosted.org/packages/76/71/d78c7dceb80f01b94c1f7886c479a204f53ca3a887b89ebb701e85263837/scikit_surprise-1.1.5-cp314-cp314t-macosx_11_0_arm64.whl", hash = "sha256:410feda9c98abbcd42ba515c902cf6af750f647c550ad64b210c16d09234bfed", size = 545231, upload-time = "2026-05-30T17:11:15.748Z" },
+    { url = "https://files.pythonhosted.org/packages/bf/ec/68f80dd49770afaadc92e009faa84a23b6b77fa4c1879b51732282b9bd27/scikit_surprise-1.1.5-cp314-cp314t-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:163793cdf0cdb09f292b83cf59c3bc5bd1c8253e62c7e4cb15dbc4d6e37e7f74", size = 3083251, upload-time = "2026-05-30T17:11:35.51Z" },
+    { url = "https://files.pythonhosted.org/packages/66/17/fa2f60f64315151f496aca3b0960fa84b3dccfeb0d86646259f93b69cf01/scikit_surprise-1.1.5-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:93c68e80e8c02b356040d85e8f899cf50967c773aa601cd3ac2dc3e1dc1b4bcd", size = 3026681, upload-time = "2026-05-30T17:11:55.164Z" },
+    { url = "https://files.pythonhosted.org/packages/35/83/a07ed5d8e42656c343d868342383a002d4fd38ce7bb1e8909ea457e27c85/scikit_surprise-1.1.5-cp314-cp314t-win_amd64.whl", hash = "sha256:8e0707b9324f89a6e1334717745e00ffd57459a97ba986470f1ea18eee0d8799", size = 1377315, upload-time = "2026-05-30T17:12:11.143Z" },
 ]
 
 [[package]]

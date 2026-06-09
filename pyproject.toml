@@ -26,6 +26,7 @@ dependencies = [
     "rank-bm25>=0.2.2",
     "requests>=2.34.2",
     "scikit-learn>=1.9.0",
+    "scikit-surprise>=1.1.5",
     "seaborn>=0.13.2",
     "sentence-transformers>=5.5.1",
     "statsmodels>=0.14.6",
