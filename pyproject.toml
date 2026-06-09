@@ -6,6 +6,7 @@ readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
     "edgartools>=5.35.1",
+    "faker>=40.21.0",
     "feedparser>=6.0.12",
     "fredapi>=0.5.2",
     "jupyter>=1.1.1",
