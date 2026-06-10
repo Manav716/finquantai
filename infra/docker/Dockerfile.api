@@ -1,0 +1,23 @@
+FROM python:3.11-slim
+
+WORKDIR /app
+
+RUN apt-get update && apt-get install -y \
+    gcc \
+    g++ \
+    && rm -rf /var/lib/apt/lists/*
+
+COPY pyproject.toml .
+
+RUN pip install uv
+RUN uv pip install --system fastapi uvicorn pydantic \
+    pandas numpy scikit-learn xgboost joblib \
+    yfinance python-dotenv requests
+
+COPY src/ ./src/
+COPY data/ ./data/
+COPY .env.example .env
+
+EXPOSE 8000
+
+CMD ["uvicorn", "src.api.main:app", "--host", "0.0.0.0", "--port", "8000"]
