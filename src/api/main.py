@@ -323,3 +323,26 @@ async def chat(request: ChatRequest):
 if __name__ == "__main__":
     import uvicorn
     uvicorn.run(app, host="0.0.0.0", port=8000, reload=True)
+# Override chat endpoint with real agent
+from src.api.agent import run_agent as _run_agent
+
+@app.post("/chat/v2")
+async def chat_v2(request: ChatRequest):
+    try:
+        result = _run_agent(
+            user_id=request.user_id,
+            message=request.message,
+            thread_id=request.thread_id or "default"
+        )
+        return {
+            "user_id": request.user_id,
+            "thread_id": request.thread_id,
+            "message": request.message,
+            "response": result['response'],
+            "agents_used": result['agents_used'],
+            "sources": result['sources'],
+            "intent": result['intent'],
+            "timestamp": datetime.now().isoformat()
+        }
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))

@@ -7,7 +7,7 @@ const config = {
     portfolioVar: '/portfolio/var',
     sentiment: (ticker: string) => `/sentiment/${ticker}`,
     recommend: '/recommend',
-    chat: '/chat',
+    chat: '/chat/v2',
   }
 };
 
